@@ -46,14 +46,26 @@
     .skip {
       position: absolute;
       left: 12px;
-      top: -40px;
+      top: 12px;
       background: var(--forest);
       color: var(--white);
       padding: 8px 12px;
       border-radius: 8px;
       z-index: 50;
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      white-space: nowrap;
     }
-    .skip:focus { top: 12px; }
+    .skip:focus {
+      clip: auto;
+      clip-path: none;
+      width: auto;
+      height: auto;
+      overflow: visible;
+    }
 
     header.site {
       position: sticky;
